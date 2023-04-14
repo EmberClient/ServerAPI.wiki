@@ -30,15 +30,16 @@ public final class APITest extends JavaPlugin implements Listener {
 
         if (event.getMessage().equalsIgnoreCase("/register")) {
             player.sendMessage(ChatColor.GREEN + "Registering your device...");
-            serverAPI.sendPacket(player, new OutAttestationRegister());
             expecting.add(player.getUniqueId());
+
+            serverAPI.sendPacket(player, new OutAttestationRegister());
         } else if (event.getMessage().equalsIgnoreCase("/auth")) {
             if (!keys.containsKey(player.getUniqueId())) {
                 player.sendMessage(ChatColor.RED + "You have not yet registered your device.");
                 return;
             }
 
-            player.sendMessage(ChatColor.GREEN + "Registering your device...");
+            player.sendMessage(ChatColor.GREEN + "Authenticating your device...");
 
             byte[] data = new byte[512];
             try {
