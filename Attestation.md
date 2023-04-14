@@ -1,4 +1,4 @@
-Attestation lets you securely verify a user's device using cryptography.
+Attestation allows you to securely verify a user's device using cryptography.
 
 ***
 
