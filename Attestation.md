@@ -1,7 +1,5 @@
 Attestation lets you securely verify a user's device using cryptography.
 
-Example code can be found below:
-
 ***
 
 ```java
